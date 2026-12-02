@@ -1,0 +1,31 @@
+var
+  n : int;
+
+automaton P
+actions: go;
+
+urgent loc idle: invariant True
+  when True sync go goto busy;
+
+urgent loc busy: invariant True
+  when n < 2 do {n <- n + 1} goto busy;
+  when n = 2 do {n <- 0} goto idle;
+end
+
+automaton Q
+actions: go;
+
+urgent loc waiting: invariant True
+  when True sync go goto waiting;
+end
+
+init = {
+  discrete =
+    loc[P] <- idle,
+    loc[Q] <- waiting,
+    n <- 0
+  ;
+  continuous = True;
+}
+
+end

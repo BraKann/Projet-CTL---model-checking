@@ -1,0 +1,25 @@
+var
+  i : int;
+  b : bool;
+
+automaton compteur
+actions: ;
+
+urgent loc l0: invariant True
+  when i < 2 do {i <- i + 1, b <- not(b)} goto l0;
+  when i = 2 goto l1;
+
+urgent loc l1: invariant True
+  when True do {i <- 0} goto l0;
+end
+
+init <- {
+  discrete =
+    loc[compteur] <- l0,
+    i <- 0,
+    b <- False
+  ;
+  continuous = True;
+}
+
+end

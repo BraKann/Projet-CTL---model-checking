@@ -1,0 +1,1 @@
+property := #synth AG (b => (loc[compteur] = l0 & i = 1));

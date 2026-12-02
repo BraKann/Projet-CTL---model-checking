@@ -1,0 +1,24 @@
+var
+
+automaton A1
+actions: ;
+
+urgent loc s0: invariant True
+  when True goto s1;
+  when True goto s2;
+
+urgent loc s1: invariant True
+  when True goto s0;
+
+urgent loc s2: invariant True
+  when True goto s2;
+end
+
+init <- {
+  discrete =
+    loc[A1] <- s0
+  ;
+  continuous = True;
+}
+
+end

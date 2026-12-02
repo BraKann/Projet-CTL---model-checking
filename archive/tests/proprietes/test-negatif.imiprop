@@ -1,0 +1,1 @@
+property := #synth AF (loc[A1] = s2);

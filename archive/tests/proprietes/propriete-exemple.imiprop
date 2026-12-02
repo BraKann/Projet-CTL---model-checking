@@ -1,0 +1,1 @@
+property := #synth AF (loc[P] = busy & n = 2);

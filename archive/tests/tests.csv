@@ -1,0 +1,4 @@
+modele;propriete;attendu;justification
+modele-exemple;propriete-exemple;True;(écrire ici une courte phrase)
+test-positif;test-positif;True;seul etat avec b vrai : (l0, i=1)
+test-negatif;test-negatif;False;contre-exemple s0 s1 s0 s1 ...
