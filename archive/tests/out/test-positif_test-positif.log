@@ -1,0 +1,38 @@
+ [0m***************************************************************
+ *  [1mIMITATOR 3.4.1 "Cheese Durian"[0m                             *
+ *                                                             *
+ *                                       Étienne André et al.  *
+ *                                                2009 - 2026  *
+ *                          LSV, ENS de Cachan & CNRS, France  *
+ *        LIPN, Université Sorbonne Paris Nord & CNRS, France  *
+ *  Université de Lorraine, CNRS, Inria, LORIA, Nancy, France  *
+ *                                            www.imitator.fr  *
+ *                                                             *
+ *                                        Build: HEAD/3ee8d66  *
+ *                        Build date: 2026-10-21 13:43:46 UTC  *
+ ***************************************************************[0m
+ [0mModel: `tests/modeles/test-positif.imi`[0m
+ [0mAlgorithm: global invariant synthesis[0m
+ [0mMerge algorithm enabled (on-the-fly [AMPP22])[0m
+ [0mMerge candidates heuristics: queue[0m
+ [0mNo automatic removal of variables declared but not used.[0m
+ [0mStarting running algorithm AG…[0m
+ [0mStarting time: Wed Dec 2, 2026 11:33:14
+ [0m
+ [0mComputing post^1 from 1 state.[0m
+ [0mComputing post^2 from 1 state.[0m
+ [0mComputing post^3 from 1 state.[0m
+ [0mComputing post^4 from 1 state.[0m
+ [0m
+ Fixpoint reached at a depth of 5: 4 states with 4 transitions in the final state space.[0m
+ [0m
+   [AG] Algorithm completed after 0.004 second.[0m
+ [0m
+ Final positive constraint guaranteeing global safety:[0m
+ [92;40mTrue[0m
+ [94mThis positive constraint is exact (sound and complete)[0m
+ [0m
+ Result written to file `tests/out/test-positif_test-positif.res`.[0m
+
+ [1;32;40m[1mIMITATOR successfully terminated[0m (after 0.005 second)[0m
+
