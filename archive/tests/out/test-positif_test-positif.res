@@ -1,8 +1,8 @@
 (************************************************************
  * Result by: IMITATOR 3.4.1 "Cheese Durian" (build HEAD/3ee8d66)
- * Model    : 'tests/modeles/test-positif.imi'
- * Generated: Wed Dec 2, 2026 11:33:15
- * Command  : ./imitator tests/modeles/test-positif.imi tests/proprietes/test-positif.imiprop -no-var-autoremove -output-prefix tests/out/test-positif_test-positif
+ * Model    : 'archive/tests/modeles/test-positif.imi'
+ * Generated: Thu Dec 24, 2026 16:39:46
+ * Command  : imitator archive/tests/modeles/test-positif.imi archive/tests/proprietes/test-positif.imiprop -no-var-autoremove -output-prefix archive/tests/out/test-positif_test-positif
  ************************************************************)
 
 
@@ -42,21 +42,21 @@ Constraint nature                       : good
 Number of states                        : 4
 Number of transitions                   : 4
 Number of computed states               : 5
-Total computation time                  : 0.001 second
-States/second in state space            : 2433.2 (4/0.001 second)
-Computed states/second                  : 3041.5 (5/0.001 second)
-Estimated memory                        : 2.946 MiB (i.e., 386219 words of size 8)
+Total computation time                  : 0.005 second
+States/second in state space            : 799.3 (4/0.005 second)
+Computed states/second                  : 999.2 (5/0.005 second)
+Estimated memory                        : 2.942 MiB (i.e., 385648 words of size 8)
 ------------------------------------------------------------
 
 ------------------------------------------------------------
  Statistics: Algorithm counters
 ------------------------------------------------------------
-main algorithm + parsing                : 0.002 second
-main algorithm                          : 0.001 second
+main algorithm + parsing                : 0.013 second
+main algorithm                          : 0.005 second
 ------------------------------------------------------------
  Statistics: Parsing counters
 ------------------------------------------------------------
-model parsing and converting            : 0.000 second
+model parsing and converting            : 0.005 second
 ------------------------------------------------------------
  Statistics: State computation counters
 ------------------------------------------------------------
@@ -75,5 +75,5 @@ state space drawing                     : 0.000 second
 ------------------------------------------------------------
  Statistics: Global counter
 ------------------------------------------------------------
-total                                   : 0.002 second
+total                                   : 0.015 second
 ------------------------------------------------------------

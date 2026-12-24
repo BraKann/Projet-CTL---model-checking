@@ -11,17 +11,17 @@
  *                                        Build: HEAD/3ee8d66  *
  *                        Build date: 2026-10-21 13:43:46 UTC  *
  ***************************************************************[0m
- [0mModel: `tests/modeles/modele-exemple.imi`[0m
+ [0mModel: `archive/tests/modeles/modele-exemple.imi`[0m
  [0mAlgorithm: unavoidability synthesis[0m
  [0mNo automatic removal of variables declared but not used.[0m
  [0m
-   [AF] Algorithm completed after 0.023 second.[0m
+   [AF] Algorithm completed after 0.014 second.[0m
  [0m
  Final positive constraint guaranteeing AF:[0m
  [92;40mTrue[0m
  [94mThis positive constraint is exact (sound and complete)[0m
  [0m
- Result written to file `tests/out/modele-exemple_propriete-exemple.res`.[0m
+ Result written to file `archive/tests/out/modele-exemple_propriete-exemple.res`.[0m
 
  [1;32;40m[1mIMITATOR successfully terminated[0m (after 0.024 second)[0m
 
