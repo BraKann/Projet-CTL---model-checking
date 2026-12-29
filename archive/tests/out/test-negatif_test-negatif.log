@@ -15,7 +15,7 @@
  [0mAlgorithm: unavoidability synthesis[0m
  [0mNo automatic removal of variables declared but not used.[0m
  [0m
-   [AF] Algorithm completed after 0.014 second.[0m
+   [AF] Algorithm completed after 0.005 second.[0m
  [0m
  Final positive constraint guaranteeing AF:[0m
  [92;40mFalse[0m
@@ -23,5 +23,5 @@
  [0m
  Result written to file `archive/tests/out/test-negatif_test-negatif.res`.[0m
 
- [1;32;40m[1mIMITATOR successfully terminated[0m (after 0.024 second)[0m
+ [1;32;40m[1mIMITATOR successfully terminated[0m (after 0.036 second)[0m
 

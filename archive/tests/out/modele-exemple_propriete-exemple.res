@@ -1,7 +1,7 @@
 (************************************************************
  * Result by: IMITATOR 3.4.1 "Cheese Durian" (build HEAD/3ee8d66)
  * Model    : 'archive/tests/modeles/modele-exemple.imi'
- * Generated: Thu Dec 24, 2026 16:39:46
+ * Generated: Tue Dec 29, 2026 22:21:03
  * Command  : imitator archive/tests/modeles/modele-exemple.imi archive/tests/proprietes/propriete-exemple.imiprop -no-var-autoremove -output-prefix archive/tests/out/modele-exemple_propriete-exemple
  ************************************************************)
 
@@ -43,20 +43,20 @@ Number of states                        : 4
 Number of transitions                   : 3
 Number of computed states               : 4
 Total computation time                  : 0.000 second
-States/second in state space            : 6078.7 (4/0.000 second)
-Computed states/second                  : 6078.7 (4/0.000 second)
-Estimated memory                        : 2.912 MiB (i.e., 381684 words of size 8)
+States/second in state space            : 19691.5 (4/0.000 second)
+Computed states/second                  : 19691.5 (4/0.000 second)
+Estimated memory                        : 2.912 MiB (i.e., 381709 words of size 8)
 ------------------------------------------------------------
 
 ------------------------------------------------------------
  Statistics: Algorithm counters
 ------------------------------------------------------------
-main algorithm + parsing                : 0.008 second
+main algorithm + parsing                : 0.003 second
 main algorithm                          : 0.000 second
 ------------------------------------------------------------
  Statistics: Parsing counters
 ------------------------------------------------------------
-model parsing and converting            : 0.003 second
+model parsing and converting            : 0.002 second
 ------------------------------------------------------------
  Statistics: State computation counters
 ------------------------------------------------------------
@@ -75,5 +75,5 @@ state space drawing                     : 0.000 second
 ------------------------------------------------------------
  Statistics: Global counter
 ------------------------------------------------------------
-total                                   : 0.011 second
+total                                   : 0.003 second
 ------------------------------------------------------------

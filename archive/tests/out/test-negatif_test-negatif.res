@@ -1,7 +1,7 @@
 (************************************************************
  * Result by: IMITATOR 3.4.1 "Cheese Durian" (build HEAD/3ee8d66)
  * Model    : 'archive/tests/modeles/test-negatif.imi'
- * Generated: Thu Dec 24, 2026 16:39:46
+ * Generated: Tue Dec 29, 2026 22:21:03
  * Command  : imitator archive/tests/modeles/test-negatif.imi archive/tests/proprietes/test-negatif.imiprop -no-var-autoremove -output-prefix archive/tests/out/test-negatif_test-negatif
  ************************************************************)
 
@@ -42,21 +42,21 @@ Constraint nature                       : good
 Number of states                        : 3
 Number of transitions                   : 3
 Number of computed states               : 4
-Total computation time                  : 0.001 second
-States/second in state space            : 2790.6 (3/0.001 second)
-Computed states/second                  : 3720.8 (4/0.001 second)
-Estimated memory                        : 2.830 MiB (i.e., 370969 words of size 8)
+Total computation time                  : 0.000 second
+States/second in state space            : 12985.4 (3/0.000 second)
+Computed states/second                  : 17313.9 (4/0.000 second)
+Estimated memory                        : 2.830 MiB (i.e., 371002 words of size 8)
 ------------------------------------------------------------
 
 ------------------------------------------------------------
  Statistics: Algorithm counters
 ------------------------------------------------------------
-main algorithm + parsing                : 0.011 second
-main algorithm                          : 0.001 second
+main algorithm + parsing                : 0.003 second
+main algorithm                          : 0.000 second
 ------------------------------------------------------------
  Statistics: Parsing counters
 ------------------------------------------------------------
-model parsing and converting            : 0.004 second
+model parsing and converting            : 0.002 second
 ------------------------------------------------------------
  Statistics: State computation counters
 ------------------------------------------------------------
@@ -75,5 +75,5 @@ state space drawing                     : 0.000 second
 ------------------------------------------------------------
  Statistics: Global counter
 ------------------------------------------------------------
-total                                   : 0.013 second
+total                                   : 0.003 second
 ------------------------------------------------------------

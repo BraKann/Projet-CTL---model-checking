@@ -19,7 +19,7 @@ urgent loc waiting: invariant True
   when True sync go goto waiting;
 end
 
-init = {
+init <- {
   discrete =
     loc[P] <- idle,
     loc[Q] <- waiting,

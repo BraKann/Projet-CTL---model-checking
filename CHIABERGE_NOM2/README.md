@@ -11,3 +11,5 @@ imitator -version
 
 dos2unix archive/run_tests.sh archive/tests/proprietes/*.imiprop
 ./archive/run_tests.sh archive/tests
+
+imitator imitator CHIABERGE_NOM2/modeles/modele-exemple.imi -imi2PDF
