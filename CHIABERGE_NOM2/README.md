@@ -4,3 +4,10 @@
 # Lancer imitator 
 IMITATOR=./imitator ./run_tests.sh tests
 
+sudo apt update && sudo apt install -y graphviz dos2unix
+sudo cp archive/imitator /usr/local/bin/imitator
+sudo chmod +x /usr/local/bin/imitator
+imitator -version
+
+dos2unix archive/run_tests.sh archive/tests/proprietes/*.imiprop
+./archive/run_tests.sh archive/tests
