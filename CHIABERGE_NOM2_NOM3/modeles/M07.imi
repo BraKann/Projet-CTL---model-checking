@@ -1,28 +1,36 @@
 var
+  b : bool;
+  n : int;
 
 automaton P
 actions: go;
 
-urgent loc idle: invariant True
-  when True sync go goto busy;
+urgent loc s0: invariant True
+    when n > 0 goto paye;
+    when n > 0 && b goto s2;
+    when (n < 1 | not(b)) goto s0;
 
-urgent loc busy: invariant True
-  when n < 2 do {n <- n + 1} goto busy;
-  when n = 2 do {n <- 0} goto idle;
+urgent loc s1: invariant True
+    when True do {n <- n - 1} goto s0;
+
+urgent loc s2: invariant True
+    when True do {b <- True} goto s0;
+
 end
 
 automaton Q
 actions: go;
 
-urgent loc waiting: invariant True
-  when True sync go goto waiting;
+urgent loc paye: invariant True
+  when True do {b <- True} sync go goto s0;
 end
 
 init <- {
   discrete =
-    loc[P] <- idle,
-    loc[Q] <- waiting,
-    n <- 0
+    loc[P] <- s0,
+    loc[Q] <- paye,
+    n <- 2,
+    b <- False
   ;
   continuous = True;
 }
