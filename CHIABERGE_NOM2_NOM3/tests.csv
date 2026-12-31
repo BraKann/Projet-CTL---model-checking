@@ -1,0 +1,5 @@
+modele;propriete;attendu;justification
+M01;T01;True;(tout les chemins passe par s1)
+M01;T02;False;(il existe un chemin s0 -> s1 et s1 -> s0 infini qui ne passe pas par s2)
+M02;T01;False;(il existe un chemin s0 -> s2 et s2 -> s2 infini qui ne passe pas par s1)
+M02;T02;False;(il existe un chemin s0 -> s1 et s1 -> s0 infini qui ne passe pas par s2)

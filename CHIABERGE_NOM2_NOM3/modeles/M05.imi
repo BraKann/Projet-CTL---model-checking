@@ -1,0 +1,26 @@
+var
+  b : bool;
+  n : int;
+
+automaton A1
+actions: ;
+
+urgent loc s0: invariant True
+    when n > 0 && b goto s1;
+    when n > 0 goto s2;
+    when (n < 1 | not(b)) goto s0;
+
+urgent loc s1: invariant True
+    when True do {n <- n - 1, b <- False} goto s0;
+
+urgent loc s2: invariant True
+    when True do {b <- True} goto s0;
+
+end
+
+init <- { 
+    discrete = loc[A1] <- s0, n <- 2, b <- False; 
+    continuous = True;
+}
+
+end
